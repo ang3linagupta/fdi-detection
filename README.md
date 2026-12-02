@@ -74,5 +74,4 @@
 - **Difficult Attack Detection:** Load/Generation manipulation remains the most challenging attack class
 - **Research Conclusion:** Short-term temporal memory does not improve Load/Generation attack detection under the experimental conditions tested
 
-The research highlights that improving the available feature information and modeling realistic multi-hour attack campaigns may be more effective directions for enhancing pre-clearing false data injection attack detection in electricity markets.
-:::
+
