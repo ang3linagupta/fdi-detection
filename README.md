@@ -1,6 +1,6 @@
 # Pre-Clearing False Data Injection Attack Detection in Electricity Markets
 
-**Pre-Clearing False Data Injection Attack Detection in Electricity Markets** presents a machine learning-based cybersecurity framework for detecting False Data Injection Attacks (FDIA) before electricity market clearing. The research compares a temporal Long Short-Term Memory (LSTM) model with a snapshot-based XGBoost classifier to investigate whether short-term temporal information improves attack detection. Using a synthetic CIGRE MV 14-bus electricity market simulation, the study evaluates five attack classes and examines the detection of subtle Load/Generation manipulation. The findings show that both models achieve over 96% overall accuracy, while XGBoost performs better in detecting the most challenging Load/Generation attack.
+**Pre-Clearing False Data Injection Attack Detection in Electricity Markets** presents a machine learning-based cybersecurity framework for detecting False Data Injection Attacks (FDIA) before electricity market clearing. The research compares a temporal Long Short-Term Memory (LSTM) model with a snapshot-based XGBoost classifier to investigate whether short-term temporal information improves attack detection.The findings show that both models achieve over 96% overall accuracy, while XGBoost performs better in detecting the most challenging Load/Generation attack.
 
 ## Technologies Used
 
